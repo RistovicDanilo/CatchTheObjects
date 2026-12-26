@@ -1,0 +1,21 @@
+body{
+    background-color: #171729;
+    color:white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1{
+    margin-top: 30px;
+}
+
+#gameCanvas{
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    background-color: #292943;
+    border: 3px solid #7777aa;
+    border-radius: 12px;
+    margin: 30px auto;
+}
